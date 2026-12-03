@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there! 👋
 
-<!--
-**Elizabeth88Busingye/Elizabeth88Busingye** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a technologist exploring the intersection of **Software Development**, **Artificial Intelligence**, **Cybersecurity**, and **GRC (Governance, Risk, and Compliance)**.
 
-Here are some ideas to get you started:
+#### 🚀 What I'm Working On
+- 💻 **Software Development:** Building practical apps and prototypes through vibe coding.
+- 🤖 **Artificial Intelligence:** Experimenting with LLMs, automation, and AI-powered tools.
+- 🛡️ **Cybersecurity:** Practicing defensive security, scripting, and vulnerability analysis.
+- 📋 **GRC:** Creating security policy templates, risk assessments, and compliance frameworks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/elizabeth-busingye-9b454249
+- Email: ebusingye88@gmail.com
